@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Casseophea Guache, IT Student and Aspiring Web Developer.">
+    <title>Home | Casseophea Guache</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Italianno&family=Viaoda+Libre&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <h2 class="logo">My Portfolio</h2>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Introduction">
+        <div class="hero-content">
+            <h1>Hello, I'm Casseophea Guache</h1>
+            <p>Information Technology Student | Aspiring Web Designer/Developer</p>
+            <!-- CTA Button (required) -->
+            <a href="contact.html" class="btn" aria-label="Get in touch with Casseophea">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Tech Stack Carousel -->
+    <section class="carousel-section" aria-label="Tech Stack">
+        <h2>Tech Stack</h2>
+        <div class="carousel-container" role="region" aria-label="Scrolling tech stack">
+            <div class="carousel-slide" aria-hidden="true">
+
+                <!-- First set -->
+                <div class="skill-card html-card"><h3>HTML</h3></div>
+                <div class="skill-card css-card"><h3>CSS</h3></div>
+                <div class="skill-card js-card"><h3>JavaScript</h3></div>
+                <div class="skill-card php-card"><h3>PHP</h3></div>
+                <div class="skill-card java-card"><h3>Java</h3></div>
+                <div class="skill-card csharp-card"><h3>C#</h3></div>
+                <div class="skill-card figma-card"><h3>Figma</h3></div>
+                <div class="skill-card mysql-card"><h3>MySQL</h3></div>
+                <div class="skill-card mongo-card"><h3>MongoDB</h3></div>
+
+                <!-- Duplicate for seamless loop -->
+                <div class="skill-card html-card"><h3>HTML</h3></div>
+                <div class="skill-card css-card"><h3>CSS</h3></div>
+                <div class="skill-card js-card"><h3>JavaScript</h3></div>
+                <div class="skill-card php-card"><h3>PHP</h3></div>
+                <div class="skill-card java-card"><h3>Java</h3></div>
+                <div class="skill-card csharp-card"><h3>C#</h3></div>
+                <div class="skill-card figma-card"><h3>Figma</h3></div>
+                <div class="skill-card mysql-card"><h3>MySQL</h3></div>
+                <div class="skill-card mongo-card"><h3>MongoDB</h3></div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="skills" aria-label="My Projects">
+        <h2>My Projects</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card project1-card">
+                <h3>Project 1</h3>
+                <p>Finance Buddy - Web for Financial Literacy</p>
+            </div>
+
+            <div class="skill-card project2-card">
+                <h3>Project 2</h3>
+                <p>Campus Lost and Found Management System</p>
+            </div>
+
+            <div class="skill-card project3-card">
+                <h3>Project 3</h3>
+                <p>Simple Calculator</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Image Carousel (required: image slider) -->
+    <section class="image-carousel-section" aria-label="Project Screenshots">
+        <h2>Project Screenshots</h2>
+
+        <div class="image-carousel-container" role="region" aria-label="Project image slider">
+            <div class="image-carousel-slide">
+
+                <img src="images/1stProj.png" alt="Screenshot of Finance Buddy project">
+                <img src="images/2ndProj.png" alt="Screenshot of Campus Lost and Found project">
+                <img src="images/lost_item.png" alt="Screenshot of Campus Lost and Found project - lost item page">
+                <img src="images/found_item.png" alt="Screenshot of Campus Lost and Found project - found item page">
+                <img src="images/claims.png" alt="Screenshot of Campus Lost and Found project - claimed item page">
+                <img src="images/3rdProj.png" alt="Screenshot of Simple Calculator project">
+
+                <img src="images/1stProj.png" alt="Screenshot of Finance Buddy project">
+                <img src="images/2ndProj.png" alt="Screenshot of Campus Lost and Found project">
+                <img src="images/lost_item.png" alt="Screenshot of Campus Lost and Found project - lost item page">
+                <img src="images/found_item.png" alt="Screenshot of Campus Lost and Found project - found item page">
+                <img src="images/claims.png" alt="Screenshot of Campus Lost and Found project - claimed item page">
+                <img src="images/3rdProj.png" alt="Screenshot of Simple Calculator project">
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Teaser -->
+    <section class="about-teaser fade-in" aria-label="About Casseophea">
+        <img src="images/cassLogo.jpg" alt="Photo of Casseophea Guache" class="teaser-image">
+        <div class="teaser-text">
+            <h2>Who Am I?</h2>
+            <p>Hi! I'm Casseophea, an Information Technology student passionate about creating meaningful web experiences.</p>
+            <p>I enjoy blending design and development to bring ideas into reality.</p>
+            <a href="about.html" class="btn" aria-label="Read more about Casseophea">Learn More About Me</a>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner fade-in" aria-label="Call to action">
+        <h2>Let's Work Together</h2>
+        <p>Have a project in mind or just want to say hi?</p>
+        <a href="contact.html" class="btn" aria-label="Go to contact page">Get in Touch</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Casseophea Guache. All rights reserved.</p>
+    </footer>
+
+    <!-- Scroll fade-in animation -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>

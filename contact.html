@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Casseophea Guache — IT Student and Aspiring Web Developer.">
+    <title>Contact | Casseophea Guache</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Italianno&family=Viaoda+Libre&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar" aria-label="Main navigation">
+            <h2 class="logo">My Portfolio</h2>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Socials -->
+        <section class="contact-section" aria-label="Social media and contact links">
+            <h2>Get in Touch</h2>
+
+            <div class="socials-container">
+
+                <a href="mailto:youremail@gmail.com" class="social-card" aria-label="Send an email to Casseophea">
+                    <img src="images/gmailLogo.png" alt="Gmail logo">
+                    <span>Gmail</span>
+                    <p>youremail@gmail.com</p>
+                </a>
+
+                <a href="https://facebook.com/yourprofile" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Visit Casseophea's Facebook profile (opens in new tab)">
+                    <img src="images/fbLogo.png" alt="Facebook logo">
+                    <span>Facebook</span>
+                    <p>Your Name</p>
+                </a>
+
+                <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Visit Casseophea's Instagram profile (opens in new tab)">
+                    <img src="images/igLogo.png" alt="Instagram logo" class="ig-logo">
+                    <span>Instagram</span>
+                    <p>@yourhandle</p>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section" aria-label="Contact form">
+            <h2>Send a Message</h2>
+
+            <form class="contact-form" action="#" method="post" novalidate>
+
+                <label for="name" class="sr-only">Your Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                    aria-required="true">
+
+                <label for="email" class="sr-only">Your Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                    aria-required="true">
+
+                <label for="message" class="sr-only">Your Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Your Message"
+                    required
+                    aria-required="true"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Casseophea Guache. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
